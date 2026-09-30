@@ -24,7 +24,3 @@ This repository documents my journey in **Competitive Programming**, with a focu
 - Data Structures
 - Advanced Algorithms
 
-## Repository Structure
-
-Problems and contest solutions are organized by problem:
-
